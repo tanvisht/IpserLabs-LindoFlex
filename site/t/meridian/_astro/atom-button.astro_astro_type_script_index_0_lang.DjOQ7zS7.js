@@ -1,0 +1,1 @@
+import{l as c}from"./lenis.KcBsLFMD.js";const l=Array.from(document.querySelectorAll(".button"));l.forEach(e=>{const t=e.getAttribute("href");if(t&&t[0]==="#"){const r=document.querySelector(t);e.addEventListener("click",o=>{o.preventDefault(),c.scrollTo(r,{offset:-200})})}});

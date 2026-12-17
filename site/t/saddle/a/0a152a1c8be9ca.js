@@ -1,0 +1,2 @@
+$(".contact-modal").on("click",".modal-close",function(){$(".news-letter").css("display",""),Cookies.set("contact-modal","dismissed",{expires:liquid__newsletterDismiss,path:"/"}),$(".contact-modal").removeClass("contact-modal--active")}),$("section").hasClass("contact-modal")&&Cookies.get("contact-modal")!="dismissed"&&$(".contact-modal").delay(1e4).fadeIn(400);
+//# sourceMappingURL=/cdn/shop/t/252/assets/newsletter-popup.js.map?v=84343559238892587811797011203

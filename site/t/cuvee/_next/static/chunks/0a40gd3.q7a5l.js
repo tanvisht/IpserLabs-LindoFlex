@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,11795,i=>{"use strict";i.s(["getViewportFillHeight",0,function(i=2){return Math.ceil(Math.max(window.innerHeight,window.visualViewport?.height??0))+i},"getViewportHeight",0,function(){return Math.round(window.visualViewport?.height??window.innerHeight)}])}]);

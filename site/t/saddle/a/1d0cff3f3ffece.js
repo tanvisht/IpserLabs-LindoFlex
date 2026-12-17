@@ -1,0 +1,2 @@
+$(".membership__tab").on("click",function(e){e.preventDefault();var $tabitem=$($(this).attr("href")),$tabimage=$($(this).attr("href")+"--image");$(".membership__tab.active, .membership__image.active").removeClass("active"),$(".membership__type--block.active").removeClass("active"),$tabitem.addClass("active"),$tabimage.addClass("active"),$(this).addClass("active"),$($tabitem).hasClass("active")});
+//# sourceMappingURL=/cdn/shop/t/252/assets/tabs.js.map?v=172867729801820310631797011234
